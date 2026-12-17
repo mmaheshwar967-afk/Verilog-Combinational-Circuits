@@ -7,3 +7,5 @@ Verilog RTL designs, testbenches, and Xilinx Vivado elaborated schematics coveri
 - Multiplexers & Demultiplexers
 - Encoders & Decoders
 - SR Latch
+- 8-Bit ALU RTL Design
+  [!8-bit ALU RTL Design](ALU_PROJECT_RTL_DESIGN.jpg)
