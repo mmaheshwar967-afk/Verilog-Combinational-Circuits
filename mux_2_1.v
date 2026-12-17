@@ -3,7 +3,7 @@
 // Company: 
 // Engineer: 
 // 
-// Create Date: 26.11.2026 19:18:13
+// Create Date: 16.12.2026 20:14:46
 // Design Name: 
 // Module Name: mux_2_1
 // Project Name: 
@@ -20,25 +20,14 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 
-module mux_2_1(input s,input[1:0]i,output reg y);
-    always@(s,i)
-        begin
-//            case(s)
-//            0: y=i[0];
-//            1: y=i[1];
-//            default : y=0;//latch formed output connected to input defaut value
-    
-//            endcase 
-              //code using if else stmt
-              
-              if(s)
-                y=i[1];
-              else 
-                y=i[0];
-              
-              
-              
-         end
-         
-      
+module mux_2_1(
+    input [4:0] in1,in2, input sel, output reg  [4:0]y
+);
+    always @(*)
+    begin
+        case(sel)
+            1'b0 : y = in1;
+            1'b1 : y = in2;
+        endcase
+    end
 endmodule

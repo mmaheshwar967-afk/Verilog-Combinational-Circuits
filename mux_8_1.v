@@ -1,0 +1,41 @@
+`timescale 1ns / 1ps
+//////////////////////////////////////////////////////////////////////////////////
+// Company: 
+// Engineer: 
+// 
+// Create Date: 16.12.2026 19:41:29
+// Design Name: 
+// Module Name: mux_8_1
+// Project Name: 
+// Target Devices: 
+// Tool Versions: 
+// Description: 
+// 
+// Dependencies: 
+// 
+// Revision:
+// Revision 0.01 - File Created
+// Additional Comments:
+// 
+//////////////////////////////////////////////////////////////////////////////////
+
+
+module mux_8_1(
+    input [7:0] in0,in1,in2,in3,in4,in5,in6,in7,input [3:0] sel, output reg[7:0]y
+    );
+    
+    always @(*)
+        begin
+            case(sel)
+               3'b000 : y = in0; 
+               3'b001 : y = in1; 
+               3'b010 : y = in2; 
+               3'b011 : y = in3; 
+               3'b100 : y = in4; 
+               3'b101 : y = in5; 
+               3'b110 : y = in6; 
+               3'b111 : y = in0; 
+               default : y = 8'b00000000;
+            endcase
+        end
+endmodule
